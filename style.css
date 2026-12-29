@@ -1,0 +1,6 @@
+/* Tailwind CSS handles the main styling. */
+
+/* Smooth scrolling */
+html {
+    scroll-behavior: smooth;
+}
